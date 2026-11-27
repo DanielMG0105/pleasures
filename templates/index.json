@@ -16,10 +16,10 @@
           "type": "image-left--video-right",
           "settings": {
             "image1": "shopify://shop_images/Black_Friday_26_Flyers_SALE-10.jpg",
-            "image1_m": "shopify://shop_images/Black_Friday_26_Flyers_SALE-10.jpg",
+            "image1_m": "shopify://shop_images/Black_Friday_26_Flyers-22.jpg",
             "video": "https://cdn.shopify.com/videos/c/o/v/1ecc9d7d67d346bd98506d24cc964830.mp4",
             "video_m": "https://cdn.shopify.com/videos/c/o/v/1ecc9d7d67d346bd98506d24cc964830.mp4",
-            "image_mobile": "second",
+            "image_mobile": "main",
             "overlay_color": "#000000",
             "opacity": 2,
             "title": "BLACK FRIDAY BLACK BOXES",
