@@ -12,23 +12,26 @@
     "vertical_carousel_UbrPqh": {
       "type": "vertical-carousel",
       "blocks": {
-        "1_image_eKzKfe": {
-          "type": "1-image",
-          "disabled": true,
+        "image_left_video_right_jxpLWM": {
+          "type": "image-left--video-right",
           "settings": {
-            "image1": "shopify://shop_images/BF.02_fd09d8ef-42df-40a2-bc39-54d4a02e0eca.jpg",
-            "image1_m": "shopify://shop_images/Black_Friday_26_Flyers-12.jpg",
+            "image1": "shopify://shop_images/Black_Friday_26_Flyers_SALE-10.jpg",
+            "image1_m": "shopify://shop_images/Black_Friday_26_Flyers_SALE-10.jpg",
+            "video": "https://cdn.shopify.com/videos/c/o/v/1ecc9d7d67d346bd98506d24cc964830.mp4",
+            "video_m": "https://cdn.shopify.com/videos/c/o/v/1ecc9d7d67d346bd98506d24cc964830.mp4",
+            "image_mobile": "second",
             "overlay_color": "#000000",
             "opacity": 2,
-            "title": "BLACK FRIDAY",
-            "description": "AVAILABLE NOW",
-            "button_text": "SHOP THE COLLECTION",
+            "title": "BLACK FRIDAY BLACK BOXES",
+            "description": "",
+            "button_text": "SHOP NOW!!",
             "link": "shopify://collections/black-friday",
-            "position": "rightbottom"
+            "position": "centercenter"
           }
         },
         "2_images_Pe9LYb": {
           "type": "2-images",
+          "disabled": true,
           "settings": {
             "image1": "shopify://shop_images/Black_Friday_26_Flyers_LIVENOW-01.jpg",
             "image1_m": "shopify://shop_images/Black_Friday_26_Flyers_LIVENOW-01.jpg",
@@ -46,7 +49,7 @@
         }
       },
       "block_order": [
-        "1_image_eKzKfe",
+        "image_left_video_right_jxpLWM",
         "2_images_Pe9LYb"
       ],
       "name": "BLACK FRIDAY",
