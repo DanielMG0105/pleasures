@@ -991,3 +991,12 @@ body.article .article-template .article-template__content p{
   
 }
 
+
+
+/* CLAUDE FIX 2026-11-29: collection cards flipping to back photo after scroll.
+   Swiper fade (no crossFade) sets every slide to opacity 1 when slide progress resets to 0,
+   so the last image sat on top. Only the active slide shows; hover swap still works.
+   Undo: delete from this comment to END CLAUDE FIX. */
+.collection-product-slider-swiper.swiper-fade .swiper-slide:not(.swiper-slide-active){opacity:0 !important}
+.collection-product-slider-swiper.swiper-fade .swiper-slide-active{opacity:1 !important}
+/* END CLAUDE FIX */
