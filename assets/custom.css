@@ -999,4 +999,6 @@ body.article .article-template .article-template__content p{
    Undo: delete from this comment to END CLAUDE FIX. */
 .collection-product-slider-swiper.swiper-fade .swiper-slide:not(.swiper-slide-active){opacity:0 !important}
 .collection-product-slider-swiper.swiper-fade .swiper-slide-active{opacity:1 !important}
+/* Sold-out badge was black text on a clear pill: invisible on the homepage's black sections. */
+.card-wrapper .badge{background-color:#fff !important;color:#000 !important;border-color:#000 !important}
 /* END CLAUDE FIX */
