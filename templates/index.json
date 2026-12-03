@@ -25,7 +25,7 @@
             "title": "BLACK FRIDAY BLACK BOXES",
             "description": "",
             "button_text": "SHOP NOW!!",
-            "link": "shopify://collections/black-friday",
+            "link": "shopify://collections/eoysale",
             "position": "centercenter"
           }
         },
@@ -43,7 +43,7 @@
             "title": "BLACK FRIDAY",
             "description": "AVAILABLE NOW",
             "button_text": "SHOP THE COLLECTION",
-            "link": "shopify://collections/black-friday",
+            "link": "shopify://collections/eoysale",
             "position": "centercenter"
           }
         }
