@@ -1002,3 +1002,6 @@ body.article .article-template .article-template__content p{
 /* Sold-out badge was black text on a clear pill: invisible on the homepage's black sections. */
 .card-wrapper .badge{background-color:#fff !important;color:#000 !important;border-color:#000 !important}
 /* END CLAUDE FIX */
+/* CLAUDE ALPHA BANNER 2026-12-11: phones crop the 1440x402 Alpha banner to a 20rem box and cut the logo off. Show it whole on this collection only. */
+@media screen and (max-width:749px){html:has(link[rel="canonical"][href$="/collections/alpha-industries"]) .collection-hero__image-container{height:auto;aspect-ratio:1440/402}html:has(link[rel="canonical"][href$="/collections/alpha-industries"]) .collection-hero__image-container img{width:100%;height:100%;object-fit:cover}}
+/* END CLAUDE ALPHA BANNER */
