@@ -124,3 +124,27 @@ $(function(){
    
   
 });
+
+/* CLAUDE MOBILE SWIPE 2026-12-10: product card photo swipe on phones (<=750px) for grids the theme's own
+   init misses: collab pages (body class "collection.collab-collection"), infinite-scroll pages, search.
+   Skips cards already set up, cards with one photo, and cards inside a sideways slider (homepage).
+   Desktop untouched. Undo: delete from this comment to END CLAUDE MOBILE SWIPE. */
+(function(){
+  var SEL='.collection-product-slider-swiper';
+  function run(){
+    if(typeof Swiper!=='function'||window.innerWidth>750)return;
+    document.querySelectorAll(SEL).forEach(function(el){
+      if(el.swiper||el.hasAttribute('data-swiper-initialized'))return;
+      if(el.querySelectorAll('.swiper-slide').length<2)return;
+      if(el.parentElement&&el.parentElement.closest('slider-component, .slider, .swiper'))return;
+      el.setAttribute('data-swiper-initialized','true');
+      try{ new Swiper(el,{effect:'slide',loop:false,autoplay:false,speed:300}); }catch(e){}
+    });
+  }
+  function start(){
+    setTimeout(run,300);
+    var t; new MutationObserver(function(){clearTimeout(t);t=setTimeout(run,250);}).observe(document.body,{childList:true,subtree:true});
+  }
+  if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',start);else start();
+})();
+/* END CLAUDE MOBILE SWIPE */
